@@ -1,9 +1,14 @@
 # 📘 MLIR 中文文档
 
-本项目旨在提供 [MLIR（Multi-Level Intermediate Representation）官方英文文档](https://mlir.llvm.org/docs/) 的中文版本，帮助国内开发者更好地理解和使用 MLIR 编译器框架，降低 MLIR 的学习门槛。
+本项目旨在提供 [MLIR（Multi-Level Intermediate Representation）官方英文文档](https://mlir.llvm.org/docs/) 的[中文版本](https://zyinquan.github.io/mlir-zh/)，帮助国内开发者更好地理解和使用 MLIR 编译器框架，降低 MLIR 的学习门槛。
+
+## 🌐 在线文档
+
+你可以直接访问我们的在线文档站点，无需本地部署：
+
+👉 [MLIR 中文文档](https://zyinquan.github.io/mlir-zh/)
 
 ## 项目特点
-
 
 
 * 📖 **完整中文文档**：完整翻译 MLIR 官方文档，覆盖核心概念、方言、Pass 等全部内容
@@ -14,11 +19,6 @@
 
 * 🤝 **开源协作**：欢迎所有开发者参与贡献，共同完善中文文档生态
 
-## 🌐 在线文档
-
-你可以直接访问我们的在线文档站点，无需本地部署：
-
-👉 [MLIR 中文文档](https://zyinquan.github.io/mlir-zh/)
 
 ## 🖥️ 本地预览文档
 
