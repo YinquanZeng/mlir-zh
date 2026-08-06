@@ -224,7 +224,7 @@ for (auto indexedResult : llvm::enumerate(op->getResults())) {
 运行命令：`mlir-opt -test-print-defuse`。
 
 Value 与使用者的链式关系示意图：
-![Index Map Example](/includes/img/DefUseChains.svg)
+![Index Map Example](../includes/img/DefUseChains.svg)  
 
 Value 的所有使用记录（`OpOperand` / `BlockOperand`）存储在双向链表中，该结构在**全部使用替换（RAUW，Replace All Uses With）** 场景下效率极高：
-![Index Map Example](/includes/img/Use-list.svg)
+![Index Map Example](../includes/img/Use-list.svg)  
