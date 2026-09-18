@@ -36,7 +36,7 @@
 * [设计原理与思考](./Rationale/_index.zh.md)
     * [通用DAG重写器架构设计原理](./Rationale/RationaleGenericDAGRewriter.zh.md)
     * [线性代数方言设计原理：适配编译器的自定义算子](./Rationale/RationaleLinalgDialect.zh.md)
-    * [MLIR整体设计思想](./Rationale/RationaleMLIR.zh.md)
+    * [MLIR整体设计思想](./Rationale/Rationale.zh.md)
     * [MLIR在机器学习框架图算法中的增量式应用](./Rationale/MLIRForGraphAlgorithms.zh.md)
     * [MLIR：简化多面体表示的设计依据](./Rationale/RationaleSimplifiedPolyhedralForm.zh.md)
     * [副作用与投机执行](./Rationale/SideEffectsAndSpeculation.zh.md)
